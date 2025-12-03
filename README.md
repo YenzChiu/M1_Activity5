@@ -1,1 +1,1 @@
-# M1_Activity5
+# Java Activities
